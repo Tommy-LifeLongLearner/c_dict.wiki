@@ -73,7 +73,7 @@ the current item [STF_DICT_ITEM]() and the index of that item [int]() and return
 * dict => [STF_DICT]() A dictionary to clear
 
 ### [STF_DELETE_DICT(dict)]()
-**Action:** Delete a dictionary (clear the dictionary and make it points to NULL) \
+**Action:** Delete a dictionary (clear the dictionary and make it points to `NULL`) \
 **Return:** None \
 **Arguments:** 
 * dict => [STF_DICT]() A dictionary to delete
