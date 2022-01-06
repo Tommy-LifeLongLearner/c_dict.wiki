@@ -1,6 +1,6 @@
 ### [STF_DICT_CREATE()]()
-**Action:** Create a new dictionary
-**Return:** The address of the new dictionary
+**Action:** Create a new dictionary \
+**Return:** The address of the new dictionary \
 **Arguments:** None
 
 ### [STF_DICT_ADD(dict, key, value)]()
