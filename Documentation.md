@@ -4,7 +4,7 @@
 **Arguments:** None
 
 ### [STF_DICT_ADD(dict, key, value)]()
-**Action:** Add a key value pair to a dictionary \
+**Action:** Add a key value pair to a dictionary but if the key exists then update its value \
 **Return:** [bool]() Whether the operation has succeded \
 **Arguments:**
 * dict => [STF_DICT]() A dictionary to add the key value pair in
